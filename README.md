@@ -9,6 +9,8 @@
   &nbsp;·&nbsp;
   <a href="https://nivassetu.com/"><b>NivaSetu</b></a>
   &nbsp;·&nbsp;
+  <a href="https://adityalab.in/"><b>Aditya Lab</b></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/shivam-9090"><b>GitHub</b></a>
 </p>
 
@@ -44,6 +46,20 @@ Currently building products and digital systems at **[InfoVision Digital](https:
 ## Selected work
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://adityalab.in/">Aditya AI ↗</a></h3>
+      <p>An AI assistant for Indian languages. Ask in Hindi, Gujarati, English and four more, in their own script or in Latin letters.</p>
+      <p><code>LLMs</code> <code>Speech</code> <code>OCR</code> <code>Evaluation</code></p>
+      <a href="https://adityalab.in/research">Read the research →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/shivam-9090/indic-roman-gap">Indic Roman Gap ↗</a></h3>
+      <p>How much accuracy a model loses when an Indian language is typed in Latin letters. A frozen, reproducible test.</p>
+      <p><code>Python</code> <code>Benchmark</code> <code>Indic NLP</code></p>
+      <a href="https://github.com/shivam-9090/indic-roman-gap">View repository →</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://crm.infovision.digital/">CRM Vision ↗</a></h3>
