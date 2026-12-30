@@ -1,17 +1,19 @@
 <p align="center">
-  <img src="header.svg?v=4" alt="Shivam Vaghani — AI/ML Engineer and Full-Stack Product Developer" width="100%" />
+  <img src="header.jpg" alt="Shivam Vaghani, founder of Ameyam Infotech and Aditya Lab in Surat, India" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://infovision.digital/"><b>Studio</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://crm.infovision.digital/"><b>CRM Vision</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://nivassetu.com/"><b>NivaSetu</b></a>
+  <a href="https://ameyamtech.com/"><b>Ameyam Infotech</b></a>
   &nbsp;·&nbsp;
   <a href="https://adityalab.in/"><b>Aditya Lab</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/shivam-9090"><b>GitHub</b></a>
+  <a href="https://ameyamtech.com/about/shivam-vaghani/"><b>About me</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shivam-vaghani"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@shivamvaghaniai"><b>YouTube</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://huggingface.co/shivam909067"><b>Hugging Face</b></a>
 </p>
 
 <br />
@@ -20,7 +22,7 @@
 
 I build intelligent software from the first system diagram to the final interaction. My work sits at the intersection of **AI engineering**, **full-stack product development**, and **high-quality interface design**—with a strong bias toward solutions that are useful in production, not only impressive in demos.
 
-Currently building products and digital systems at **[InfoVision Digital](https://infovision.digital/)** from Surat, India.
+I am the founder of **[Ameyam Infotech](https://ameyamtech.com/)** ([@ameyam-infotech](https://github.com/ameyam-infotech)), a technology company in Surat, India, and of **[Aditya Lab](https://adityalab.in/)**, our AI lab for Indian languages.
 
 <br />
 
@@ -62,7 +64,7 @@ Currently building products and digital systems at **[InfoVision Digital](https:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://crm.infovision.digital/">CRM Vision ↗</a></h3>
+      <h3><a href="https://github.com/shivam-9090/CRM-VISION">CRM Vision ↗</a></h3>
       <p>A production CRM platform for managing pipelines, companies, contacts, activities, teams, and business health from one operating system.</p>
       <p><code>Next.js</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Redis</code></p>
       <a href="https://github.com/shivam-9090/CRM-VISION">View repository →</a>
@@ -76,10 +78,10 @@ Currently building products and digital systems at **[InfoVision Digital](https:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://infovision.digital/">InfoVision Digital ↗</a></h3>
-      <p>A software studio presence shaped around premium web applications, mobile products, custom platforms, and AI integrations.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Motion</code></p>
-      <a href="https://github.com/shivam-9090/infovision-digital">View repository →</a>
+      <h3><a href="https://ameyamtech.com/">Ameyam Infotech ↗</a></h3>
+      <p>Our company in Surat. We design, build and run web platforms, mobile apps, AI systems and cloud infrastructure.</p>
+      <p><code>Web</code> <code>Mobile</code> <code>AI</code> <code>Cloud</code></p>
+      <a href="https://ameyamtech.com/services/">See what we do →</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/shivam-9090/EXOVITA-ECOMMERCE">Exovita Commerce ↗</a></h3>
@@ -89,6 +91,13 @@ Currently building products and digital systems at **[InfoVision Digital](https:
     </td>
   </tr>
 </table>
+
+<br />
+
+## Writing
+
+- **[How to test an AI chatbot before you buy it](https://ameyamtech.com/insights/test-ai-chatbot/)**: seven checks to run with your own customer questions, with a score sheet.
+- **[Our model looked 10 points better at maths. It wasn't.](https://dev.to/shivam9090/our-model-looked-10-points-better-at-maths-it-wasnt-307f)** How one setting in our own test fooled us.
 
 <br />
 
@@ -124,7 +133,7 @@ Infrastructure Docker · GitHub Actions · Linux · Cloud deployments
 <div align="center">
   <p><b>Have an ambitious product to build?</b></p>
   <p>
-    <a href="https://infovision.digital/">Start a conversation through InfoVision Digital</a>
+    <a href="https://ameyamtech.com/contact/">Start a conversation with Ameyam Infotech</a>
   </p>
   <sub>Thoughtful systems. Precise execution. Software built to last.</sub>
 </div>
